@@ -24,6 +24,7 @@ markers:
   - {type: indent, offset: 12, content: 　　, id: KR1a0125_krp_008-bkkind3}
   - {type: substitution, offset: 13, original: 騐, replacement: 驗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17258}}
   - {type: punctuation, offset: 17, content: (, id: KR1a0125_krp_008-bkkpn1}
+  - {type: voice, offset: 17, length: 17, name: note, id: n1}
   - {type: punctuation, offset: 26, content: /, id: KR1a0125_krp_008-bkkpn2}
   - {type: punctuation, offset: 34, content: ), id: KR1a0125_krp_008-bkkpn3}
   - {type: 'kr:newline', offset: 34, content: '
@@ -4588,6 +4589,7 @@ markers:
   - {type: line-break, offset: 13637, content: '', id: KR1a0125_WYG_008-48b06}
   - {type: indent, offset: 13637, content: 　, id: KR1a0125_krp_008-bkkind765}
   - {type: punctuation, offset: 13637, content: (, id: KR1a0125_krp_008-bkkpn4}
+  - {type: voice, offset: 13637, length: 5, name: note, id: n2}
   - {type: punctuation, offset: 13640, content: /, id: KR1a0125_krp_008-bkkpn5}
   - {type: punctuation, offset: 13642, content: ), id: KR1a0125_krp_008-bkkpn6}
   - {type: 'kr:newline', offset: 13642, content: '
@@ -6561,6 +6563,7 @@ markers:
   - {type: indent, offset: 19707, content: 　, id: KR1a0125_krp_008-bkkind1101}
   - {type: substitution, offset: 19709, original: 歩, replacement: 步, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20787}}
   - {type: punctuation, offset: 19726, content: (, id: KR1a0125_krp_008-bkkpn7}
+  - {type: voice, offset: 19726, length: 8, name: note, id: n3}
   - {type: punctuation, offset: 19727, content: /, id: KR1a0125_krp_008-bkkpn8}
   - {type: punctuation, offset: 19728, content: ), id: KR1a0125_krp_008-bkkpn9}
   - {type: 'kr:newline', offset: 19728, content: '
@@ -8003,4 +8006,4 @@ markers:
 
       ', id: KR1a0125_krp_008-bkkkrnewl1511}
   back: []
-hash: sha256:2b5b7e481eade5c3cbb432b48be713d606e0529ef36eb22db287ccd7498b288c
+hash: sha256:4e0ec70ae6872c39ecace840c6ecf46e4172b77c3588be1586b44214be2bfe91
